@@ -1,0 +1,144 @@
+/* ===== Global background (optional, for all pages) ===== */
+body {
+  background:
+    radial-gradient(circle at top left, rgba(108, 99, 255, 0.12), transparent 55%),
+    radial-gradient(circle at bottom right, rgba(0, 201, 183, 0.12), transparent 55%),
+    #f7f8ff;
+  min-height: 100vh;
+}
+
+/* Give the main container some "page" feel on pages using py-5 */
+.container.py-5 {
+  min-height: calc(100vh - 80px);
+}
+
+/* ===== Shared card shadow used in hero + upload ===== */
+.card-shadow,
+.upload-card {
+  box-shadow: 0 14px 35px rgba(15, 23, 42, 0.12);
+}
+
+/* ===== HERO CARD (left Resume Analyzer card) ===== */
+.hero-card {
+  background: rgba(255, 255, 255, 0.9);
+  backdrop-filter: blur(12px);
+  border-radius: 20px;
+  border: 1px solid rgba(108, 99, 255, 0.12);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.hero-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 18px 40px rgba(15, 23, 42, 0.18);
+}
+
+/* Brand heading color */
+.brand-color {
+  color: #6C63FF;
+}
+
+/* Fine-tune hero text */
+.hero-card .lead {
+  font-size: 1.02rem;
+}
+
+/* ===== HERO IMAGE (right column) ===== */
+.text-center img[alt="Resume illustration"] {
+  max-width: 520px !important;   /* still respects your inline max 600 */
+  max-height: 620px !important;
+  filter: drop-shadow(0 12px 25px rgba(15, 23, 42, 0.25));
+}
+
+/* ===== Buttons (keep Bootstrap classes, just restyle theme) ===== */
+.btn-primary {
+  background: linear-gradient(135deg, #6C63FF, #4c46d9);
+  border: none;
+  font-weight: 600;
+  border-radius: 999px;
+  padding: 10px 26px;
+  box-shadow: 0 10px 22px rgba(108, 99, 255, 0.35);
+  transition: all 0.22s ease;
+}
+
+.btn-primary:hover {
+  background: linear-gradient(135deg, #584fff, #3b35c3);
+  box-shadow: 0 14px 30px rgba(108, 99, 255, 0.5);
+  transform: translateY(-1px);
+}
+
+/* Secondary outline -> teal accent */
+.btn-outline-secondary {
+  border-radius: 999px;
+  border-width: 2px;
+  border-color: #00C9B7;
+  color: #00C9B7;
+  font-weight: 600;
+  padding: 9px 24px;
+  background: transparent;
+  transition: all 0.22s ease;
+}
+
+.btn-outline-secondary:hover {
+  background: #00C9B7;
+  color: #ffffff;
+  box-shadow: 0 10px 22px rgba(0, 201, 183, 0.35);
+}
+
+/* ===== Upload card section ===== */
+.upload-card {
+  background: rgba(255, 255, 255, 0.96) !important;
+  border-radius: 20px !important;
+  border-left-width: 6px !important;
+  border-left-style: solid !important;
+  border-left-color: #6C63FF !important;
+}
+
+/* Upload heading color override */
+.upload-card h3.fw-bold {
+  color: #1f2933 !important;
+}
+
+/* Upload description text */
+.upload-card p.text-muted {
+  font-size: 0.95rem !important;
+}
+
+/* Dashed dropzone (the inner div with p-4, mt-3, text-center) */
+.upload-card .p-4.mt-3.text-center {
+  border: 2px dashed rgba(108, 99, 255, 0.7) !important;
+  border-radius: 16px !important;
+  background: rgba(255, 255, 255, 0.95) !important;
+  transition: border-color 0.25s ease, background 0.25s ease, transform 0.2s ease,
+    box-shadow 0.25s ease;
+}
+
+.upload-card .p-4.mt-3.text-center:hover {
+  border-color: #00C9B7 !important;
+  background: rgba(108, 99, 255, 0.03) !important;
+  transform: translateY(-2px);
+  box-shadow: 0 10px 24px rgba(15, 23, 42, 0.18);
+}
+
+/* Label inside dropzone */
+.upload-card .p-4.mt-3.text-center label {
+  font-size: 0.98rem !important;
+  color: #4b5563 !important;
+  font-weight: 500 !important;
+}
+
+/* ===== Responsive tweaks ===== */
+@media (max-width: 767px) {
+  .hero-card {
+    text-align: center;
+  }
+
+  .hero-card .btn {
+    width: 100%;
+    margin-bottom: 8px;
+  }
+
+  .text-center img[alt="Resume illustration"] {
+    max-width: 80% !important;
+    margin-top: 20px;
+  }
+}

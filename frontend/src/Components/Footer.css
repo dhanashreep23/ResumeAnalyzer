@@ -1,0 +1,123 @@
+.skillify-footer {
+  background: linear-gradient(
+    135deg,
+    rgba(108, 99, 255, 0.12),
+    rgba(0, 201, 183, 0.12)
+  ),
+  #1e1e2f;
+  padding: 50px 0 25px 0;
+  color: #ececec;
+  backdrop-filter: blur(8px);
+  border-top: 3px solid rgba(108, 99, 255, 0.4);
+  box-shadow: 0 -6px 22px rgba(0, 0, 0, 0.25);
+  /* position: fixed; */
+  margin-top: 10vh;
+  bottom: 0;
+  width: 100%;
+}
+
+.footer-brand .brand-name {
+  font-size: 1.6rem;
+  font-weight: 700;
+  color: #6C63FF;
+  letter-spacing: 0.5px;
+}
+
+.footer-description {
+  color: #c9c9d6;
+  margin-top: 10px;
+  line-height: 1.5;
+  font-size: 0.95rem;
+}
+
+.footer-title {
+  color: #fff;
+  font-weight: 700;
+  font-size: 1rem;
+  letter-spacing: 0.6px;
+  margin-bottom: 12px;
+  text-transform: uppercase;
+}
+
+.skillify-footer a {
+  color: #dcdcf5;
+  text-decoration: none;
+  transition: color 0.25s ease;
+}
+
+.skillify-footer a:hover {
+  text-shadow: 0px 0px 6px rgba(108, 99, 255, 0.8);
+}
+
+.footer-contact {
+    text-decoration: none;
+  list-style: none;
+  padding: 0;
+}
+
+.footer-contact li {
+  font-size: 0.95rem;
+  margin-bottom: 8px;
+  color: #e6e6f3;
+  display: flex;
+  align-items: center;
+}
+
+.footer-contact li i {
+  color: #fff;
+  margin-right: 8px;
+  font-size: 1.1rem;
+}
+
+.footer-divider {
+  width: 100%;
+  height: 1px;
+  background: rgba(237, 237, 255, 0.1);
+  margin: 25px 0;
+}
+
+.footer-bottom {
+  text-align: center;
+}
+
+.footer-bottom p {
+  margin: 0;
+  font-size: 0.9rem;
+  color: #bdbde4;
+  letter-spacing: 0.3px;
+}
+
+.footer-bottom strong {
+  color: #fff;
+}
+
+.skillify-footer ul li a {
+  position: relative;
+}
+
+.skillify-footer ul li a::after {
+  content: "";
+  width: 0%;
+  height: 2px;
+  background: #fff;
+  position: absolute;
+  bottom: -3px;
+  left: 0;
+  transition: width 0.3s ease;
+}
+
+.skillify-footer ul li a:hover::after {
+  width: 100%;
+}
+
+@media (max-width: 768px) {
+  .footer-brand {
+    text-align: center;
+  }
+  .footer-title {
+    text-align: center;
+  }
+  .footer-contact {
+    text-align: center;
+  }
+}

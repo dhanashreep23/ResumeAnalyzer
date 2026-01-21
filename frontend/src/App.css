@@ -1,0 +1,206 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap');
+
+/*
+	Global design system & color palette
+	- Primary: Indigo (modern, tech feel)
+	- Accent: Teal (friendly highlight)
+	- Light surfaces + subtle gradients for depth
+*/
+:root {
+	/* Colors */
+	--bg: #F7FAFF;              /* very light blue */
+	--surface: #FFFFFF;         /* card background */
+	--primary: #6C63FF;         /* indigo primary */
+	--primary-600: #574FE6;
+	--accent: #00C9B7;          /* teal accent */
+	--muted: #64748B;           /* neutral text */
+	--text: #0F1724;            /* primary text */
+	--glass: rgba(255,255,255,0.8);
+	--shadow: rgba(15,23,36,0.10);
+	--success: #10B981;
+	--danger: #EF4444;
+
+	/* Layout scale */
+	--space-xs: 6px;
+	--space-sm: 12px;
+	--space-md: 20px;
+	--space-lg: 32px;
+	--radius-sm: 8px;
+	--radius-md: 12px;
+	--radius-lg: 18px;
+
+	--container-max: 1180px;
+}
+
+/* Body + root layout */
+html, body, #root {
+	height: 100%;
+}
+
+body{
+	background: linear-gradient(180deg, #FBFDFF 0%, rgba(108,99,255,0.03) 60%);
+	color: var(--text);
+	font-family: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+	-webkit-font-smoothing: antialiased;
+	-moz-osx-font-smoothing: grayscale;
+	line-height: 1.45;
+	margin: 0;
+}
+
+.hero-card{
+	background: linear-gradient(90deg, rgba(108,99,255,0.06), rgba(0,201,183,0.04));
+	border: 1px solid rgba(16,24,40,0.04);
+	border-radius: var(--radius-lg);
+	padding: calc(var(--space-md) + 4px);
+}
+
+.brand-color{
+	color: var(--primary) !important;
+}
+
+.card-shadow {
+	box-shadow: 0 10px 30px var(--shadow);
+}
+
+.muted-small{
+	color: var(--muted);
+}
+
+.score-badge{
+	font-size: 1.05rem;
+	padding: .4rem .7rem;
+	border-radius: 999px;
+	background: linear-gradient(90deg, rgba(108,99,255,0.12), rgba(0,201,183,0.06));
+	color: var(--primary-600);
+	font-weight: 700;
+}
+
+/* Utility & typography */
+.container { max-width: var(--container-max); margin: 0 auto; padding-left: 18px; padding-right: 18px; }
+
+.lead { color: #33403b; }
+
+h1, h2, h3, h4 { color: var(--text); font-weight: 700; letter-spacing: -0.3px; }
+p { color: rgba(15,23,36,0.85); }
+
+.lead { color: #33403b; }
+
+/* Buttons */
+.btn-primary { background: linear-gradient(90deg, var(--primary), var(--primary-600)); border: none; color: #fff; padding: .55rem .9rem; border-radius: 10px; font-weight: 700; box-shadow: 0 6px 28px rgba(108,99,255,0.14); }
+.btn-primary:hover { transform: translateY(-2px); box-shadow: 0 18px 40px rgba(108,99,255,0.12); }
+.btn-outline-secondary { border-color: rgba(34,34,34,0.08); }
+
+/* Cards */
+.card { border-radius: var(--radius-md); background: linear-gradient(180deg, rgba(255,255,255,0.8), rgba(250,250,255,0.6)); border: 1px solid rgba(15,23,36,0.03); }
+.card .card-body { padding: 1.4rem; }
+
+/* Inputs */
+.form-control { border-radius: 8px; border: 1px solid rgba(15,23,36,0.07); padding: .58rem .7rem; }
+.form-control:focus { box-shadow: 0 8px 30px rgba(100,116,139,0.06); border-color: var(--primary-600); }
+
+/* Footer */
+.site-footer { padding: 2.2rem 0; margin-top: 3.4rem; background: linear-gradient(180deg, transparent, rgba(108,99,255,0.02)); border-top: 1px solid rgba(15,23,36,0.03); }
+.site-footer .brand { font-weight:700; font-size:1.05rem; color: var(--text); }
+.site-footer small { color: var(--muted); }
+
+/* Cards subtle hover */
+/* .card-shadow:hover { transform: translateY(-6px); transition: transform .18s ease-out; } */
+
+/* Responsive touches */
+@media (max-width: 768px) {
+	.hero-card img { max-width: 320px; }
+	.card .card-body { padding: 12px; }
+}
+
+/* navbar brand gradient */
+.navbar .navbar-brand.brand-color {
+	background: linear-gradient(10deg, var(--primary), var(--accent));
+	-webkit-background-clip: text;
+	background-clip: text;
+	-webkit-text-fill-color: transparent;
+	display: inline-block; /* prevent the gradient from filling a large block */
+}
+
+/* Tidy up navbar spacing & appearance */
+.navbar { padding: .6rem 1rem; background: linear-gradient(90deg, rgba(108,99,255,0.03), rgba(0,201,183,0.02)); border-bottom: 1px solid rgba(15,23,36,0.03); }
+.navbar .nav-link { color: rgba(15,23,36,0.7); margin: 0 .35rem; padding: .45rem .6rem; border-radius: 8px; }
+.navbar .nav-link:hover, .navbar .nav-link:focus { color: var(--primary); background: rgba(108,99,255,0.04); }
+.navbar .nav-link .btn { margin: 0; padding: .36rem .7rem; }
+.navbar .navbar-toggler { border: none; }
+
+/* make login button small and subtle */
+.btn-outline-primary { border-color: rgba(108,99,255,0.14); color: var(--primary); background: transparent; padding: .48rem .8rem; border-radius: 10px; }
+.btn-outline-primary:hover { background: rgba(108,99,255,0.06); }
+
+/* reduce top overlap of hero by spacing the container from navbar */
+.container.mt-4 { margin-top: 1.6rem !important; }
+
+/* nicer list hover */
+.list-group-item:hover { background: rgba(16,24,36,0.03); transition: background .12s ease-in; }
+
+/* form labels */
+.form-label, label { color: rgba(15,23,36,0.9); font-weight: 600; }
+
+/* small muted */
+.muted-small { font-size: .85rem; }
+
+/* Small helper layout classes */
+.center { display:flex; align-items:center; justify-content:center; }
+.stack { display:flex; gap:var(--space-sm); flex-wrap:wrap; }
+
+.page-header { padding: var(--space-lg) 0; display:flex; align-items:center; gap:18px; }
+.page-header .title { font-size: 1.6rem; }
+.page-sub { color: var(--muted); font-size: .95rem; }
+
+/* Utility for small badges */
+.badge-soft { background: linear-gradient(90deg, rgba(108,99,255,0.08), rgba(0,201,183,0.02)); color: var(--primary-600); font-weight:700; padding: .35rem .6rem; border-radius: 999px; }
+
+/* small responsive tweaks */
+@media (max-width: 576px) {
+	.page-header { flex-direction: column; align-items: flex-start; gap: 8px; }
+}
+
+/* unlock card for dashboard and suggestions promotional panel */
+.unlock-card {
+	border-radius: var(--radius-md);
+	background: linear-gradient(180deg, rgba(108,99,255,0.06), rgba(255,255,255,0.7));
+	padding: 18px;
+	border: 1px solid rgba(15,23,36,0.04);
+}
+
+.unlock-card h4 { color: var(--primary-600); }
+.unlock-card ul { padding-left: 18px; }
+
+/* home dashboard card common helper */
+.home-card { max-width: 100%; margin: 0 auto; }
+.home-card .card-body { padding: 1.25rem; }
+
+/* feedback presentation for uploaded resume */
+.feedback-card { border-radius: 12px; margin-top: 12px; background: var(--surface); border: 1px solid rgba(15,23,36,0.04); box-shadow: 0 10px 30px rgba(15,23,36,0.06); }
+.feedback-card ul { padding-left: 18px; }
+.feedback-card li { margin-bottom: 6px; color: rgba(15,23,36,0.8); }
+
+
+
+
+/* Navbar theme using global palette (accent-1, accent-2, primary) */
+
+/* light navbar background */
+.navbar { background-color: var(--accent-1) !important; padding: .6rem 1rem; border-bottom: 2px solid rgba(77,92,96,0.06); }
+
+.navbar-brand { font-size: 1.1rem; font-weight: 700; }
+
+.nav-link { color: rgba(77,92,96,0.95) !important; font-weight: 600; margin-right: .35rem; }
+.nav-link:hover { color: var(--primary) !important; }
+
+.btn-outline-primary { color: var(--primary) !important; border-color: rgba(77,92,96,0.16) !important; }
+
+.dropdown-menu { background: var(--accent-1); border: 1px solid rgba(77,92,96,0.06); }
+.dropdown-item:hover { background: rgba(77,92,96,0.04); }
+
+.navbar-toggler { border: none; }
+
+/* smaller touch targets on mobile */
+@media (max-width: 576px) {
+  .nav-link { padding: .35rem .6rem; }
+}

@@ -1,0 +1,73 @@
+/* ===== Simple Page Padding ===== */
+.userlist-container {
+  padding-top: 30px;
+  padding-bottom: 30px;
+}
+
+/* ===== Header Alert ===== */
+.userlist-container .alert-success {
+  background: #6C63FF !important;
+  border: none !important;
+  color: #fff !important;
+  font-weight: 600;
+  border-radius: 8px;
+}
+
+/* ===== Table Styling (Minimal) ===== */
+.userlist-container table {
+  background: #fff;
+  border-radius: 8px;
+  overflow: hidden;
+  border: 1px solid #e3e3e3;
+}
+
+.userlist-container th {
+  background: #6C63FF;
+  color: white;
+  font-weight: 600;
+  padding: 12px !important;
+}
+
+.userlist-container td {
+  padding: 12px !important;
+  font-size: 15px;
+}
+
+/* Row hover but subtle */
+.userlist-container tbody tr:hover {
+  background-color: #f5f5ff;
+}
+
+/* ===== Buttons (Clean + Minimal) ===== */
+
+/* Delete */
+.action-button.delete-btn {
+  background: #dc3545 !important;
+  border: none !important;
+  font-size: 14px;
+}
+
+/* Edit */
+.action-button.edit-btn {
+  background: #6C63FF !important;
+  border: none !important;
+  font-size: 14px;
+}
+
+/* Add Skill button */
+button.btn-success.action-button {
+  background: #00C9B7 !important;
+  border: none !important;
+  font-size: 15px;
+  padding: 10px 0;
+}
+
+/* ===== Modal Styling (Minimal) ===== */
+.modal-header {
+  background: #6C63FF !important;
+  color: #fff !important;
+}
+
+.modal-content {
+  border-radius: 8px !important;
+}

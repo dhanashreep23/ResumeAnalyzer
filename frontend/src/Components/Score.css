@@ -1,0 +1,37 @@
+.animated-circle {
+  width: 220px;
+  height: 220px;
+  border-radius: 9999px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 34px;
+  font-weight: 800;
+  background: radial-gradient(circle at 30% 30%, rgba(108,99,255,0.12), rgba(0,201,183,0.04));
+  position: relative;
+  transition: transform 0.28s cubic-bezier(.2,.9,.2,1), box-shadow 0.2s ease;
+  box-shadow: 0 10px 30px rgba(15,23,36,0.08);
+  border: 1px solid rgba(15,23,36,0.04);
+}
+
+.animated-circle:hover { transform: translateY(-6px); }
+
+.animated-circle::before {
+  content: '';
+  position: absolute;
+  inset: 8px;
+  border-radius: 9999px;
+  background: conic-gradient(from 0deg, var(--primary) 0% 45%, var(--accent) 45% 100%);
+  -webkit-mask: radial-gradient(farthest-corner, transparent 64%, black 65%);
+  mask: radial-gradient(farthest-corner, transparent 64%, black 65%);
+  opacity: 0.92;
+}
+
+.animated-circle .value {
+  position: relative; z-index: 3; color: var(--surface); font-size: 2.2rem; text-shadow: 0 4px 14px rgba(16,24,36,0.18);
+}
+
+.animated-circle .label { position: absolute; bottom: 14px; font-size: .85rem; color: rgba(15,23,36,0.65); z-index: 4; }
+
+/* small responsive tweak */
+@media (max-width: 540px) { .animated-circle { width: 160px; height: 160px; } .animated-circle .value { font-size: 1.4rem } }
